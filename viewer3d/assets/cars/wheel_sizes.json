@@ -691,5 +691,19 @@
   "NIS_00_240RSWRC_83": { "front": {"width": 225, "aspect": 45, "rim": 15, "track": 1.705, "ride": 0.205}, "rear": {"width": 225, "aspect": 45, "rim": 15, "track": 1.715, "ride": 0.23} },
   "POR_MacanGTS_25": { "front": {"width": 265, "aspect": 40, "rim": 21, "track": 1.925, "ride": 0.27}, "rear": {"width": 295, "aspect": 35, "rim": 21, "track": 1.965, "ride": 0.285} },
   "SUN_Imp_66": { "front": {"width": 155, "aspect": 80, "rim": 12, "track": 1.4, "ride": 0.215}, "rear": {"width": 155, "aspect": 80, "rim": 12, "track": 1.36, "ride": 0.225} },
-  "VW_IDBuzz_25": { "front": {"width": 235, "aspect": 50, "rim": 20, "track": 1.925, "ride": 0.215}, "rear": {"width": 265, "aspect": 45, "rim": 20, "track": 1.925, "ride": 0.22} }
+  "VW_IDBuzz_25": { "front": {"width": 235, "aspect": 50, "rim": 20, "track": 1.925, "ride": 0.215}, "rear": {"width": 265, "aspect": 45, "rim": 20, "track": 1.925, "ride": 0.22} },
+  "FOR_SVTRaptor_12": { "front": {"width": 315, "aspect": 70, "rim": 17, "track": 2.181361, "ride": 0.502}, "rear": {"width": 315, "aspect": 70, "rim": 17, "track": 2.181361, "ride": 0.502} },
+  "TOY_HiluxArctic_14": { "front": {"width": 405, "aspect": 70, "rim": 15, "track": 2.091, "ride": 0.674}, "rear": {"width": 405, "aspect": 70, "rim": 15, "track": 2.13, "ride": 0.656} },
+  "LR_RangeRover_70": { "front": {"width": 205, "aspect": 80, "rim": 16, "track": 1.695, "ride": 0.398}, "rear": {"width": 205, "aspect": 80, "rim": 16, "track": 1.685, "ride": 0.445} },
+  "POR_65_911Desert_85": { "front": {"width": 235, "aspect": 60, "rim": 16, "track": 1.685, "ride": 0.265}, "rear": {"width": 235, "aspect": 60, "rim": 16, "track": 1.62, "ride": 0.265} },
+  "REN_4L_68": { "front": {"width": 135, "aspect": 80, "rim": 13, "track": 1.405, "ride": 0.35}, "rear": {"width": 135, "aspect": 80, "rim": 13, "track": 1.379, "ride": 0.33} },
+  "SUB_Outback_24": { "front": {"width": 225, "aspect": 65, "rim": 17, "track": 1.81, "ride": 0.32}, "rear": {"width": 225, "aspect": 65, "rim": 17, "track": 1.835, "ride": 0.325} },
+  "LEX_GX550_24": { "front": {"width": 265, "aspect": 70, "rim": 18, "track": 1.935, "ride": 0.425}, "rear": {"width": 265, "aspect": 70, "rim": 18, "track": 1.935, "ride": 0.425} },
+  "NIS_Skyline400R_96": { "front": {"width": 275, "aspect": 35, "rim": 18, "track": 1.775, "ride": 0.19}, "rear": {"width": 275, "aspect": 35, "rim": 18, "track": 1.785, "ride": 0.21} },
+  "DAT_Baby_65": { "front": {"width": 120, "aspect": 85, "rim": 8, "track": 1.125, "ride": 0.245}, "rear": {"width": 120, "aspect": 85, "rim": 8, "track": 1.055, "ride": 0.265} },
+  "DAT_46_1600WTA_71": { "front": {"width": 225, "aspect": 45, "rim": 15, "track": 1.68, "ride": 0.095}, "rear": {"width": 225, "aspect": 50, "rim": 15, "track": 1.73, "ride": 0.115} },
+  "MAZ_RX7Drift_86": { "front": {"width": 225, "aspect": 40, "rim": 18, "track": 1.78, "ride": 0.11}, "rear": {"width": 265, "aspect": 35, "rim": 18, "track": 1.87, "ride": 0.14} },
+  "MAZ_RX7Drift_93": { "front": {"width": 225, "aspect": 40, "rim": 18, "track": 1.885, "ride": 0.135}, "rear": {"width": 295, "aspect": 30, "rim": 18, "track": 1.875, "ride": 0.13} },
+  "TOY_4RunnerTRDPro_25": { "front": {"width": 265, "aspect": 70, "rim": 18, "track": 1.985, "ride": 0.425}, "rear": {"width": 265, "aspect": 70, "rim": 18, "track": 1.985, "ride": 0.425} },
+  "SUB_ForesterSTI_05": { "front": {"width": 225, "aspect": 45, "rim": 18, "track": 1.695, "ride": 0.23}, "rear": {"width": 225, "aspect": 45, "rim": 18, "track": 1.69, "ride": 0.235} }
 }

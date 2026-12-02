@@ -974,5 +974,14 @@
 "4181": {"model": "NIS_00_240RSWRC_83", "name": "Nissan 240RS 83", "version": "FH6"},
 "4270": {"model": "FOR_MustangGTD_25", "name": "Ford Mustang GTD 25", "version": "FH6"},
 "4282": {"model": "VW_IDBuzz_25", "name": "Volkswagen Electric Buzz 25", "version": "FH6"},
-"4311": {"model": "CIT_Ami_25", "name": "Citroën Ami 25", "version": "FH6"}
+"4311": {"model": "CIT_Ami_25", "name": "Citroën Ami 25", "version": "FH6"},
+"3898": {"model": "SUB_Outback_24", "name": "Subaru Outback Wilderness 24", "version": "FH6"},
+"4071": {"model": "LEX_GX550_24", "name": "Lexus GX 550 Overtrail 24", "version": "FH6"},
+"4120": {"model": "NIS_Skyline400R_96", "name": "Nissan NISMO 400R 96", "version": "FH6"},
+"4189": {"model": "DAT_Baby_65", "name": "Datsun Baby 64", "version": "FH6"},
+"4274": {"model": "DAT_46_1600WTA_71", "name": "Datsun #46 V-Sport 1600 WTAC 71", "version": "FH6"},
+"4301": {"model": "MAZ_RX7Drift_86", "name": "Mazda TRMNL Racing RX-7 86", "version": "FH6"},
+"4302": {"model": "MAZ_RX7Drift_93", "name": "Mazda TRMNL Racing RX-7 93", "version": "FH6"},
+"4309": {"model": "TOY_4RunnerTRDPro_25", "name": "Toyota 4Runner TRD Pro 25", "version": "FH6"},
+"4327": {"model": "SUB_ForesterSTI_05", "name": "Subaru Forester STi Version 05", "version": "FH6"}
 }
