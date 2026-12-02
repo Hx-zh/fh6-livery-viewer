@@ -1,63 +1,63 @@
 {
   "schema": 1,
-  "updated": "2026-11-18T00:11:07+08:00",
-  "commit": "c5e99854968e5854e6f9a950617798b3a8346c73",
+  "updated": "2026-12-02T23:18:04+08:00",
+  "commit": "40d8f181c7e02623c6fd6f57828a8e4ab9a4ea7d",
   "files": [
     {
       "path": "cars.json",
       "target": "cars_online.json",
       "kind": "json",
-      "bytes": 29508,
-      "sha256": "56af9ffee91a431d86b4f31472fcf2ad7b67ec07cf612a4b24edfed10ddf087d"
+      "bytes": 30138,
+      "sha256": "aedb347d31bd60192c6df3e9a5205e3e5060ced905a8f88807fea775e801f2ce"
     },
     {
       "path": "viewer3d/assets/cars/car_ids.json",
       "target": "viewer_assets/cars/car_ids.json",
       "kind": "json",
-      "bytes": 92936,
-      "sha256": "b691cf038fac26daaced11501f21fb7a3296f2508d6f65f0298e8ba263d7ddc3"
+      "bytes": 93803,
+      "sha256": "b6349bb1dcb8a2cb4a3fb2b84c9739a9d26932b3cb1c86aca0a0bb89b8302495"
     },
     {
       "path": "viewer3d/assets/cars/part_names.json",
       "target": "viewer_assets/cars/part_names.json",
       "kind": "json",
-      "bytes": 321546,
-      "sha256": "91e6d96c7d3cc3849c4b8ce91d0b36e2bf11714dc82bd2a6abd19751148cd369"
+      "bytes": 330189,
+      "sha256": "fdc44676d38496e1449bf84ec808978e2326655db37378e20bfc9a949ffd1ce8"
     },
     {
       "path": "viewer3d/assets/cars/part_names.zh-cn.json",
       "target": "viewer_assets/cars/part_names.zh-cn.json",
       "kind": "json",
-      "bytes": 350395,
-      "sha256": "89a76c92b45a00ad4bdf53de821faa81905e90fcd164183cc3ad7596176793e2"
+      "bytes": 360006,
+      "sha256": "d1adc69d8dd33067c5960111a5daec2bb63a83a8a66fd338195f913b0d5d5ea0"
     },
     {
       "path": "viewer3d/assets/cars/part_names.zh-tw.json",
       "target": "viewer_assets/cars/part_names.zh-tw.json",
       "kind": "json",
-      "bytes": 341556,
-      "sha256": "8e40a64a7b1386e0ec5243341f9990ad9e7ee123bc4d6edf6794f0a1dc9ea379"
+      "bytes": 350822,
+      "sha256": "71d0b915f10e0a574b23e5059d76f19ca5132c16c3f428e5d09a1cf5304addf4"
     },
     {
       "path": "viewer3d/assets/cars/part_names.ja.json",
       "target": "viewer_assets/cars/part_names.ja.json",
       "kind": "json",
-      "bytes": 463064,
-      "sha256": "e91eb2e6c5db3713bbd4dfd00f2a12f0604129f0afd0063df0af9e7c0d454006"
+      "bytes": 475586,
+      "sha256": "c8c5bea53d4bd3ebc05a2c425d9cbd55fbcf160cac56d11a07d7f7862430e285"
     },
     {
       "path": "viewer3d/assets/cars/part_names.ko.json",
       "target": "viewer_assets/cars/part_names.ko.json",
       "kind": "json",
-      "bytes": 375018,
-      "sha256": "68ec4b51f58c3bc90aa1d13474f5678fdab989eb7d931d491baac22f3f6abadd"
+      "bytes": 385098,
+      "sha256": "956c2e886b5d382146cea77897664a4a2a0b349746a2428b09d4376ea7e0be27"
     },
     {
       "path": "viewer3d/assets/cars/wheel_sizes.json",
       "target": "viewer_assets/cars/wheel_sizes.json",
       "kind": "json",
-      "bytes": 128627,
-      "sha256": "0608380d82e743835e1fd8b46c5273e17ec6eb7f326e0079a27b53fab3092b01"
+      "bytes": 131226,
+      "sha256": "bec53958b6794552bc797e2755d0c96094c1ade27b8f75a661130a44cb7a4c7e"
     },
     {
       "path": "viewer3d/assets/vector/shape_names.json",
